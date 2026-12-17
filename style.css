@@ -1,0 +1,3005 @@
+
+/*====General style====*/
+*{
+  box-sizing: border-box;
+}
+body{
+    margin: 0;
+    color: #eee2ce;
+    font-family: georgia,serif;
+    background:  linear-gradient(
+    rgba(15, 12, 10, 0.12),
+    rgba(15, 12, 10, 0.20)
+    ),
+    url("images 2/museum.jpg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/*====2.Navigation====*/
+nav{
+    background-color:rgba(9, 10, 12, 0.92);
+    padding: 5px 2%;
+    display: flex; 
+    align-items: center;
+    justify-content:center;
+    flex-wrap: wrap;
+    gap: 22px;
+    border-bottom: 1px solid #976a2c;
+}
+nav h2{
+    color:#d9a653 ;
+    margin: 0 auto 0 0;
+    font-size: 25px;
+}
+nav a{
+    color: #e9d5b4;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+nav a:hover{
+    color: #dfb568;
+}
+/* ===== 3. Main Sections ===== */
+section{
+    width: 90%;
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 40px;
+    border-radius: 4px;
+}
+/* ===== 4. Welcome Section ===== */
+section:first-of-type{
+   min-height: 70vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   background-color: rgba(1, 1, 0, 0.426);
+   border: 1px solid #b58a50;
+   border-top: 2px solid #d9a653;
+   padding: 60px 40px;
+}
+h1{
+   color:#f0cf91;
+   font-size: 52px;
+   font-weight: normal;
+   margin-bottom: 25px;
+}
+p{
+   color: #eee2ce;
+   font-size: 17px;
+   line-height: 1.9;
+   max-width: 850px;
+   margin: auto;
+}
+/* ===== 5. Section Titles ===== */
+h2{
+   color: #dfa74e;
+   font-weight: normal;
+   font-size: 29px;
+}
+/* ===== 6. Explore Our Museum ===== */
+section:nth-of-type(2){
+   background: transparent;
+   box-shadow: none;
+   border: none;
+   padding: 10px 0;
+   margin-bottom: 25px;
+}
+section:nth-of-type(2) img {
+    display: none;
+}
+/* ===== 7. Museum Highlights & Discover More ===== */
+section:nth-of-type(3),
+section:nth-of-type(4){
+   background-color: rgba(25, 19, 14, 0.684);
+   border: 1px solid #9c743d;
+   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+/* ===== 8. Images ===== */
+img{
+   display: block;
+   width: 100%;
+   max-width: 850px;
+   height: auto;
+   margin: 30px auto;
+   border: 2px solid #a77b3d;
+}
+/* ===== 9. Lists ===== */
+ul{
+   padding-left: 25px;
+   line-height: 2.5;
+}
+li{
+   color: #e9d5b4;
+   font-size: 17px;
+}
+li::marker{
+    color: #d9a653;
+}
+/* ===== 10. Discover More Links ===== */
+section ul a{
+    color:  #e5bd7d;
+    text-decoration: none;
+    transition: 0.3;
+}
+section ul a:hover{
+    color: white;
+    padding-left: 8px;
+}
+/* ===== 11. Divider ===== */
+hr{
+    border: none;
+    border-top: 1px solid #a77b3d;
+    width: 85%;
+}
+
+/* ===== 12. Luxury Footer Button ===== */
+
+footer {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer a {
+    display: inline-block;
+
+    color: #e9c17d;
+    background-color: rgba(20, 15, 10, 0.75);
+
+    border: 1px solid #c99a50;
+    border-radius: 30px;
+
+    padding: 14px 42px;
+
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 1px;
+
+    transition: 0.4s;
+}
+
+footer a:hover {
+    background-color: #d9a653;
+    color: #17130f;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 5px 20px rgba(217, 166, 83, 0.3);
+}
+/* ===== 13. Responsive Design ===== */
+@media(max-width:768px){
+
+    body{
+      background-attachment: scroll;
+    }
+
+    nav{
+      justify-content: center;
+      gap:15px;
+    }
+
+    nav h2 {
+      width: 100px;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    
+    section{
+      width: 94%;
+      padding: 22px;
+    }
+
+    section:first-of-type{
+      min-height: 500px;
+      padding: 45px 25px;
+    }
+ 
+    h1{
+      font-size: 32px;
+    }
+
+     section:nth-of-type(2){
+        padding: 10px 0;
+    }
+}
+
+
+/* ===== ABOUT GEM PAGE ===== */
+
+.about-page {
+    color: #eee2ce;
+}
+
+/* Main Title */
+.about-page > h1 {
+    text-align: center;
+    color: #f0cf91;
+    font-size: 42px;
+    margin: 65px auto 45px;
+}
+
+/* History Section */
+.about-page section:first-of-type {
+    width: 85%;
+    max-width: 1100px;
+    min-height: 250px;
+    margin: 45px auto;
+    padding: 45px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgba(20, 15, 10, 0.85);
+    border: 1px solid #b58a50;
+    border-top: 3px solid #d9a653;
+}
+
+/* Architecture and Pyramids Cards */
+.about-page section:nth-of-type(2),
+.about-page section:nth-of-type(4) {
+    width: 85%;
+    max-width: 1100px;
+    min-height: 280px;
+    margin: 45px auto;
+    padding: 30px 40px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    grid-template-rows: auto 1fr;
+    column-gap: 40px;
+    align-items: center;
+
+    background-color: rgba(25, 19, 14, 0.90);
+    border: 1px solid #9c743d;
+    border-left: 4px solid #d9a653;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Headings */
+.about-page section:nth-of-type(2) h2,
+.about-page section:nth-of-type(4) h2 {
+    grid-column: 1;
+    grid-row: 1;
+    color: #e0b46e;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs */
+.about-page section:nth-of-type(2) p,
+.about-page section:nth-of-type(4) p {
+    grid-column: 1;
+    grid-row: 2;
+    color: #eee2ce;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* Both Images */
+.about-page section:nth-of-type(2) img,
+.about-page section:nth-of-type(4) img {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+
+    display: block;
+    width: 260px;
+    height: 220px;
+    object-fit: cover;
+
+    border: 2px solid #b58a50;
+    padding: 5px;
+    background-color: #17130f;
+}
+
+/* Purpose Section */
+.about-page section:nth-of-type(3) {
+    width: 85%;
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 40px 50px;
+    background-color: rgba(25, 19, 14, 0.90);
+    border: 1px solid #9c743d;
+    border-top: 3px solid #d9a653;
+}
+
+/* Purpose Heading */
+.about-page section:nth-of-type(3) h2 {
+    color: #e0b46e;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+/* Purpose Paragraph */
+.about-page section:nth-of-type(3) p {
+    color: #eee2ce;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* Divider */
+.about-page hr {
+    width: 65%;
+    margin: 40px auto;
+    border: none;
+    border-top: 1px solid #b58a50;
+}
+
+/* Footer */
+.about-page footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    
+    padding: 10px 20px;
+    width: 100%;
+    margin: 40px auto 35px;
+    padding-bottom: 20px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .about-page > h1 {
+        font-size: 32px;
+    }
+
+    .about-page section:first-of-type,
+    .about-page section:nth-of-type(2),
+    .about-page section:nth-of-type(3),
+    .about-page section:nth-of-type(4) {
+        width: 92%;
+        padding: 25px;
+    }
+
+    .about-page section:nth-of-type(2),
+    .about-page section:nth-of-type(4) {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .about-page section:nth-of-type(2) img,
+    .about-page section:nth-of-type(4) img {
+        width: 100%;
+        max-width: 300px;
+        height: 220px;
+    }
+
+    .about-page section h2 {
+        font-size: 25px;
+    }
+
+    .about-page section p {
+        font-size: 15px;
+    }
+
+    .about-page footer {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}
+
+
+
+/* =================================
+   PHARAOHS PAGE
+================================= */
+
+/* Main Page */
+.pharaohs-page {
+    color: #eee2ce;
+}
+
+/* Main Heading */
+.pharaohs-page > h1 {
+    text-align: center;
+    color: #f0cf91;
+    font-size: 42px;
+    margin: 65px auto 45px;
+    letter-spacing: 1px;
+}
+
+/* Divider */
+.pharaohs-page > hr {
+    width: 65%;
+    margin: 30px auto 60px;
+    border: none;
+    border-top: 1px solid #b58a50;
+}
+
+/* Pharaoh Cards */
+.pharaohs-page section:not(:last-of-type) {
+    width: 85%;
+    max-width: 1100px;
+    min-height: 280px;
+    box-sizing: border-box;
+
+    margin: 45px auto;
+    padding: 30px 40px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+
+    background-color: rgba(25, 19, 14, 0.90);
+    border: 1px solid #9c743d;
+    border-left: 4px solid #d9a653;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Pharaoh Headings */
+.pharaohs-page section:not(:last-of-type) h2 {
+    color: #e0b46e;
+    font-size: 29px;
+    margin: 0 0 20px;
+}
+
+/* Pharaoh Paragraphs */
+.pharaohs-page section:not(:last-of-type) p {
+    color: #eee2ce;
+    font-size: 16px;
+    line-height: 2;
+    margin: 0;
+}
+
+/* Pharaoh Images */
+.pharaohs-page section:not(:last-of-type) img {
+    display: block;
+
+    width: 240px;
+    height: 210px;
+    min-width: 240px;
+
+    object-fit: cover;
+    flex-shrink: 0;
+
+    box-sizing: border-box;
+    border: 2px solid #b58a50;
+    padding: 5px;
+
+    background-color: #17130f;
+
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Text Area */
+.pharaohs-page section:not(:last-of-type) h2,
+.pharaohs-page section:not(:last-of-type) p {
+    flex: 1;
+}
+
+/* Interesting Facts Card */
+.pharaohs-page section:last-of-type {
+    width: 85%;
+    max-width: 1100px;
+    box-sizing: border-box;
+
+    margin: 75px auto;
+    padding: 40px 50px;
+
+    background-color: rgba(20, 15, 10, 0.85);
+    border: 1px solid #b58a50;
+    border-top: 3px solid #d9a653;
+}
+
+/* Interesting Facts Heading */
+.pharaohs-page section:last-of-type h2 {
+    color: #e0b46e;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Interesting Facts List */
+.pharaohs-page section:last-of-type ul {
+    padding-left: 25px;
+}
+
+.pharaohs-page section:last-of-type li {
+    color: #eee2ce;
+    font-size: 16px;
+    line-height: 2.3;
+    padding-left: 8px;
+}
+
+/* Footer */
+.pharaohs-page footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    
+    
+    padding: 5px 20px;
+    width: 100%;
+    margin: 40px auto 35px;
+    padding-bottom: 20px;
+}
+
+.pharaohs-page footer a {
+    color: #e0b46e;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.pharaohs-page footer a:hover {
+    color: rgb(36, 25, 9);
+}
+
+/* Mobile Design */
+@media (max-width: 768px) {
+
+    .pharaohs-page > h1 {
+        font-size: 32px;
+        padding: 0 15px;
+    }
+
+    .pharaohs-page section:not(:last-of-type) {
+        width: 92%;
+        padding: 25px;
+        gap: 20px;
+
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pharaohs-page section:not(:last-of-type) img {
+        width: 240px;
+        min-width: 0;
+        max-width: 100%;
+        height: 210px;
+    }
+
+    .pharaohs-page section:not(:last-of-type) h2 {
+        font-size: 25px;
+    }
+
+    .pharaohs-page section:not(:last-of-type) p {
+        font-size: 15px;
+    }
+
+    .pharaohs-page section:last-of-type {
+        width: 92%;
+        padding: 25px;
+    }
+
+    .pharaohs-page footer {
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+}
+/* Adjust Hatshepsut Image Only */
+
+.pharaohs-page section:nth-of-type(3) img {
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+
+
+
+/* =================================
+   ARTIFACTS PAGE
+================================= */
+
+/* Main Page */
+.artifacts-page {
+    color: #eee2ce;
+}
+
+/* Main Heading */
+.artifacts-page > h1 {
+    text-align: center;
+    color: #f0cf91;
+    font-size: 42px;
+    font-weight: normal;
+    margin: 65px auto 45px;
+    letter-spacing: 1px;
+}
+
+/* Introduction Section */
+.artifacts-page > section:first-of-type {
+    width: 85%;
+    max-width: 1100px;
+    min-height: 250px;
+
+    margin: 45px auto;
+    padding: 45px 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background-color: rgba(20, 15, 10, 0.85);
+    border: 1px solid #b58a50;
+    border-top: 3px solid #d9a653;
+}
+
+/* Introduction Title */
+.artifacts-page > section:first-of-type h2 {
+    color: #e0b46e;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 0 0 20px;
+}
+
+/* Introduction Paragraph */
+.artifacts-page > section:first-of-type p {
+    color: #eee2ce;
+    font-size: 16px;
+    line-height: 2;
+    margin: 0;
+}
+
+
+/* Artifacts Categories */
+.artifacts-page > ul {
+    width: 85%;
+    max-width: 1100px;
+
+    margin: 35px auto 55px;
+    padding: 22px 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 45px;
+
+    list-style: none;
+
+    background-color: rgba(25, 19, 14, 0.90);
+    border: 1px solid #9c743d;
+    border-left: 4px solid #d9a653;
+}
+
+/* Category Items */
+.artifacts-page > ul li {
+    color: #e9c17d;
+    font-size: 16px;
+}
+
+/* Artifacts Gallery */
+.artifacts-page .artifacts-container {
+    width: 85%;
+    max-width: 1100px;
+
+    margin: 50px auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* Individual Artifact Cards */
+.artifacts-page .artifacts {
+    min-width: 0;
+    min-height: 440px;
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    background-color: rgba(25, 19, 14, 0.92);
+    border: 1px solid #9c743d;
+    border-top: 3px solid #d9a653;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+
+    transition: 0.3s;
+}
+
+/* Card Hover */
+.artifacts-page .artifacts:hover {
+    transform: translateY(-5px);
+    border-color: #d9a653;
+
+    box-shadow: 0 8px 25px rgba(217, 166, 83, 0.15);
+}
+
+/* Artifact Titles */
+.artifacts-page .artifacts h3 {
+    color: #e0b46e;
+    font-size: 25px;
+    font-weight: normal;
+
+    margin: 5px 0 15px;
+}
+
+/* Artifact Descriptions */
+.artifacts-page .artifacts p {
+    color: #eee2ce;
+    font-size: 15px;
+    line-height: 2;
+
+    margin: 0 0 20px;
+}
+
+/* Artifact Images */
+.artifacts-page .artifacts img {
+    display:block;
+
+    width: 100%;
+    max-width: 50%;
+    height: 250px;
+
+    object-fit:cover;
+
+    margin: auto 0 0;
+    padding: 4px;
+
+    border: 1px solid #b58a50;
+    background-color: #17130f;
+}
+
+/* Divider */
+.artifacts-page hr {
+    width: 65%;
+    margin: 40px auto;
+
+    border: none;
+    border-top: 1px solid #a77b3d;
+}
+
+/* Footer */
+.artifacts-page footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 60px;
+    padding: 5px 20px;
+    width: 100%;
+    margin: 40px auto 35px;
+    padding-bottom: 20px;
+}
+
+/* Footer Links */
+.artifacts-page footer a {
+    color: #e9c17d;
+    background-color: rgba(20, 15, 10, 0.75);
+
+    border: 1px solid #c99a50;
+    border-radius: 30px;
+
+    padding: 14px 35px;
+
+    text-decoration: none;
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+/* Footer Hover */
+.artifacts-page footer a:hover {
+    background-color: #d9a653;
+    color: #17130f;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 5px 20px rgba(217, 166, 83, 0.3);
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    /* Main Heading */
+    .artifacts-page > h1 {
+        font-size: 32px;
+        padding: 0 15px;
+    }
+
+    /* Introduction */
+    .artifacts-page > section:first-of-type {
+        width: 92%;
+        min-height: 220px;
+        padding: 30px 25px;
+    }
+
+    .artifacts-page > section:first-of-type h2 {
+        font-size: 25px;
+    }
+
+    .artifacts-page > section:first-of-type p {
+        font-size: 15px;
+    }
+
+    /* Categories */
+    .artifacts-page > ul {
+        width: 92%;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    /* Gallery */
+    .artifacts-page .artifacts-container {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* Cards */
+    .artifacts-page .artifacts {
+        min-height: 400px;
+        padding: 22px;
+    }
+
+    .artifacts-page .artifacts h3 {
+        font-size: 23px;
+    }
+
+    .artifacts-page .artifacts p {
+        font-size: 15px;
+    }
+
+    /* Images */
+    .artifacts-page .artifacts img {
+        height: 230px;
+    }
+
+    /* Footer */
+    .artifacts-page footer {
+        gap: 20px;
+    }
+}
+
+
+/* =========================================
+   MUMMIES PAGE
+========================================= */
+
+.mummies-page section {
+    width: 85%;
+    max-width: 1150px;
+    margin: 55px auto;
+    padding: 35px 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* Main Heading */
+.mummies-page section > h2 {
+    grid-column: 1 / -1;
+
+    text-align: center;
+    color: #e1b96d;
+    font-size: 45px;
+    font-weight: normal;
+
+    margin: 10px 0 0;
+}
+
+/* Introduction Paragraph */
+.mummies-page section > p {
+    grid-column: 1 / -1;
+
+    max-width: 750px;
+    margin: 0 auto 20px;
+
+    text-align: center;
+    color: #eee2ce;
+
+    font-size: 21px;
+    line-height: 2;
+}
+
+
+/* Hide Horizontal Lines */
+.mummies-page section > hr {
+    display: none;
+}
+
+/* =========================================
+   FOUR CARDS
+========================================= */
+
+.mummies-page .mummy-card {
+    min-width: 0;
+    min-height: 470px;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    background-color: rgba(20, 15, 10, 0.90);
+
+    border: 1px solid #9c743d;
+    border-top: 3px solid #d9a653;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+
+    transition: 0.3s;
+}
+
+/* Card Hover */
+.mummies-page .mummy-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #d9a653;
+
+    box-shadow: 0 10px 30px rgba(217, 166, 83, 0.16);
+}
+
+/* Card Titles */
+.mummies-page .mummy-card h3 {
+    color: #e0b46e;
+
+    font-size: 25px;
+    font-weight: normal;
+
+    margin: 5px 0 18px;
+}
+
+/* Card Paragraphs */
+.mummies-page .mummy-card p {
+    color: #eee2ce;
+
+    font-size: 15px;
+    line-height: 2;
+
+    margin: 0 0 22px;
+}
+
+/* Normal Card Images */
+.mummies-page .mummy-card img {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+
+    margin-top: auto;
+    padding: 7px;
+
+    border: 1px solid #b58a50;
+    background-color: #17130f;
+}
+
+/* =========================================
+   FAMOUS EGYPTIAN MUMMIES CARD
+========================================= */
+
+/* Same Size as the Other Cards */
+.mummies-page .mummy-card:last-of-type {
+    min-height: 470px;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    align-content: flex-start;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Famous Mummies Title */
+.mummies-page .mummy-card:last-of-type h3 {
+    flex: 0 0 100%;
+    width: 100%;
+
+    text-align: center;
+
+    margin: 5px 0 18px;
+}
+
+/* Famous Mummies Description */
+.mummies-page .mummy-card:last-of-type p {
+    flex: 0 0 100%;
+    width: 100%;
+
+    text-align: center;
+
+    margin: 0 0 22px;
+}
+
+/* Two Images - Same Combined Width as One Normal Image */
+.mummies-page .mummy-card:last-of-type img {
+    flex: 0 0 calc(50% - 7px);
+
+    width: calc(50% - 7px);
+    height: 250px;
+
+    margin: 35px 0 0;
+    padding: 7px;
+
+    object-fit: cover;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.mummies-page footer {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 60px;
+    
+    padding: 0px 20px;
+    width: 100%;
+    margin: 40px auto 35px;
+    padding-bottom: 20px;
+}
+
+/* Footer Links */
+.mummies-page footer a {
+    color: #e9c17d;
+
+    background-color: rgba(20, 15, 10, 0.80);
+
+    border: 1px solid #c99a50;
+    border-radius: 30px;
+
+    padding: 14px 35px;
+
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Footer Hover */
+.mummies-page footer a:hover {
+    background-color: #d9a653;
+    color: #17130f;
+
+    transform: translateY(-4px);
+}
+
+/* =========================================
+   MOBILE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .mummies-page section {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .mummies-page section > h2 {
+        font-size: 30px;
+    }
+
+    .mummies-page section > p {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    .mummies-page .mummy-card {
+        min-height: 400px;
+        padding: 22px;
+    }
+
+    .mummies-page .mummy-card h3 {
+        font-size: 23px;
+    }
+
+    .mummies-page .mummy-card img {
+        height: 230px;
+    }
+
+    /* Famous Mummies Card */
+    .mummies-page .mummy-card:last-of-type {
+        min-height: 400px;
+    }
+
+    .mummies-page .mummy-card:last-of-type h3,
+    .mummies-page .mummy-card:last-of-type p {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    /* Two Equal Images */
+    .mummies-page .mummy-card:last-of-type img {
+        flex: 0 0 calc(50% - 7px);
+
+        width: calc(50% - 7px);
+        height: 230px;
+    }
+
+    .mummies-page footer {
+        gap: 20px;
+    }
+}
+
+
+
+/* =====================================
+   TREASURES PAGE
+===================================== */
+
+body.treasures-page {
+    color: #eee2ce;
+    font-family: Georgia, serif;
+}
+
+/* MAIN */
+
+body.treasures-page .treasures-main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 25px auto;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* PAGE HEADER */
+
+body.treasures-page .treasures-header {
+    margin: 35px auto 25px;
+}
+
+body.treasures-page .treasures-header h1 {
+    color: #d9a653;
+    font-size: 38px;
+    margin: 0 0 12px;
+}
+
+body.treasures-page .treasures-header p {
+    max-width: 850px;
+    margin: 10px auto 25px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* TUTANKHAMUN INTRODUCTION */
+
+body.treasures-page .tutankhamun-section {
+    width: 65%;
+    max-width: 650px;
+    min-height: 85px;
+    margin: 0 auto 25px;
+    padding: 8px 15px;
+    box-sizing: border-box;
+
+    background: rgba(15, 13, 12, 0.90);
+    border: 1px solid #a77b3d;
+    border-top: 2px solid #d9a653;
+
+    text-align: center;
+}
+
+body.treasures-page .tutankhamun-section h2 {
+    color: #d9a653;
+    font-size: 17px;
+    margin: 0 0 3px;
+}
+
+body.treasures-page .tutankhamun-section p {
+    font-size: 12px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* CARDS GRID */
+
+body.treasures-page .treasures-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 28px;
+
+    width: 100%;
+    margin: 20px auto 0;
+
+    align-items: stretch;
+    grid-auto-rows: 470px;
+}
+
+/* EACH CARD */
+
+body.treasures-page .treasure-card {
+    width: 100%;
+    height: 470px;
+    min-height: 470px;
+    box-sizing: border-box;
+
+    padding: 20px;
+
+    background: rgba(15, 13, 12, 0.92);
+
+    border: 1px solid #a77b3d;
+    border-top: 3px solid #d9a653;
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    transition: 0.3s ease;
+}
+
+/* CARD TITLES */
+
+body.treasures-page .treasure-card h2 {
+    color: #d9a653;
+    font-size: 25px;
+    margin: 5px 0 15px;
+}
+
+/* CARD TEXT */
+
+body.treasures-page .treasure-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0 0 15px;
+    max-width: 100%;
+}
+
+/* CARD IMAGES */
+
+body.treasures-page .treasure-card img {
+    display: block;
+
+    width: 95%;
+    height: 300px;
+    min-height: 200px;
+    max-width: 400px;
+    object-fit:contain;
+    object-position: center;
+
+    margin: auto auto 0;
+    padding: 7px;
+
+    box-sizing: border-box;
+
+    background: #17130f;
+
+    border: 1px solid #8e6b3e;
+}
+
+/* GOLDEN MASK & GOLDEN THRONE - SAME IMAGE FRAME */
+
+body.treasures-page .treasure-card:nth-child(1) img,
+body.treasures-page .treasure-card:nth-child(2) img {
+    width: 95%;
+    height: 200px;
+    min-height: 290px;
+    max-width: 400px;
+    box-sizing: border-box;
+    object-fit:cover;
+    object-position: center 16%;
+}
+
+
+
+/* HOVER */
+
+body.treasures-page .treasure-card:hover {
+    transform: translateY(-5px);
+    border-color: #d9a653;
+    box-shadow: 0 10px 25px rgba(217, 166, 83, 0.18);
+}
+
+/* FOOTER BUTTONS */
+
+body.treasures-page .treasures-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    
+    padding: 78px 20px;
+    width: 100%;
+    margin: 40px auto 35px;
+    padding-bottom: 20px;
+}
+
+body.treasures-page .treasures-footer a {
+    display: inline-block;
+    padding: 12px 30px;
+
+    color: #e8bd76 !important;
+    background: #17130f !important;
+
+    border: 1px solid #b58a50 !important;
+    border-radius: 25px !important;
+
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+body.treasures-page .treasures-footer a:hover,
+body.treasures-page .treasures-footer a:active {
+    color: #25190c !important;
+    background: #d9a653 !important;
+    border-color: #d9a653 !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    body.treasures-page .treasures-main {
+        width: 94%;
+    }
+
+    body.treasures-page .treasures-header h1 {
+        font-size: 30px;
+    }
+
+    body.treasures-page .tutankhamun-section {
+        width: 95%;
+    }
+
+    body.treasures-page .treasures-container {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 25px;
+    }
+
+    body.treasures-page .treasure-card {
+        height: auto;
+        min-height: 470px;
+    }
+
+    body.treasures-page .treasure-card img {
+        height: 250px;
+        min-height: 250px;
+    }
+
+    body.treasures-page .treasures-footer {
+        margin-top: 35px;
+        gap: 12px;
+    }
+}
+
+
+
+
+
+/* =========================================
+   PHARAOH'S CHALLENGE - QUIZ PAGE
+========================================= */
+
+/* MAIN PAGE */
+
+body.quiz-page {
+    color: #eee2ce;
+    font-family: Georgia, serif;
+}
+
+/* MAIN CONTAINER */
+
+.quiz-page .quiz-main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.quiz-page .quiz-hero {
+    position: relative;
+    text-align: center;
+
+    margin: 55px auto 65px;
+    padding: 65px 35px 45px;
+
+    background:
+        linear-gradient(
+            rgba(12, 10, 8, 0.83),
+            rgba(12, 10, 8, 0.92)
+        );
+
+    border: 1px solid #9c743d;
+    border-top: 3px solid #d9a653;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Decorative corners */
+
+.quiz-page .quiz-hero::before,
+.quiz-page .quiz-hero::after {
+    content: "";
+    position: absolute;
+
+    width: 65px;
+    height: 65px;
+
+    border-color: #d9a653;
+    border-style: solid;
+}
+
+.quiz-page .quiz-hero::before {
+    top: 12px;
+    left: 12px;
+
+    border-width: 1px 0 0 1px;
+}
+
+.quiz-page .quiz-hero::after {
+    bottom: 12px;
+    right: 12px;
+
+    border-width: 0 1px 1px 0;
+}
+
+/* Small Label */
+
+.quiz-page .quiz-eyebrow {
+    color: #d9a653;
+
+    font-size: 12px;
+    letter-spacing: 5px;
+
+    display: block;
+    margin-bottom: 20px;
+}
+
+/* Main Title */
+
+.quiz-page .quiz-hero h1 {
+    color: #f0cf91;
+
+    font-size: 55px;
+    font-weight: normal;
+
+    margin: 0 0 20px;
+
+    letter-spacing: 2px;
+}
+
+/* Description */
+
+.quiz-page .quiz-hero p {
+    max-width: 720px;
+
+    color: #d8c7aa;
+
+    font-size: 17px;
+    line-height: 2;
+
+    margin: 0 auto 35px;
+}
+
+/* =========================================
+   QUIZ STATISTICS
+========================================= */
+
+.quiz-page .quiz-stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 0;
+
+    max-width: 650px;
+    margin: auto;
+
+    border-top: 1px solid rgba(217, 166, 83, 0.35);
+    padding-top: 25px;
+}
+
+.quiz-page .quiz-stats div {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.quiz-page .quiz-stats div + div {
+    border-left: 1px solid rgba(217, 166, 83, 0.35);
+}
+
+.quiz-page .quiz-stats strong {
+    color: #e5bd7d;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.quiz-page .quiz-stats span {
+    color: #a99a83;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   QUIZ PANEL
+========================================= */
+
+.quiz-page .quiz-panel {
+    width: 100%;
+
+    padding: 40px;
+
+    background-color: rgba(12, 10, 8, 0.94);
+
+    border: 1px solid #8e6b3e;
+    border-top: 3px solid #d9a653;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Panel Heading */
+
+.quiz-page .quiz-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+
+    border-bottom: 1px solid rgba(217, 166, 83, 0.3);
+}
+
+.quiz-page .quiz-panel-heading span {
+    color: #b58a50;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.quiz-page .quiz-panel-heading h2 {
+    color: #f0cf91;
+
+    font-size: 32px;
+    font-weight: normal;
+
+    margin: 12px 0 0;
+}
+
+.quiz-page .quiz-icon {
+    color: #d9a653;
+    font-size: 55px;
+}
+
+/* =========================================
+   QUESTIONS GRID
+========================================= */
+
+.quiz-page .quiz-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+/* Individual Question */
+
+.quiz-page .quiz-question {
+    min-width: 0;
+
+    margin: 0;
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(42, 32, 22, 0.75),
+            rgba(19, 15, 12, 0.95)
+        );
+
+    border: 1px solid #70532f;
+    border-left: 3px solid #a77b3d;
+
+    transition: 0.3s ease;
+}
+
+.quiz-page .quiz-question:hover {
+    border-color: #c99a50;
+    transform: translateY(-3px);
+}
+
+/* Question Title */
+
+.quiz-page .quiz-question legend {
+    width: 100%;
+
+    color: #eee2ce;
+
+    font-size: 17px;
+    line-height: 1.7;
+
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+/* Question Number */
+
+.quiz-page .question-number {
+    display: inline-flex;
+
+    width: 35px;
+    height: 35px;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 10px;
+
+    color: #17130f;
+    background: #d9a653;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* =========================================
+   ANSWER OPTIONS
+========================================= */
+
+.quiz-page .answer-options {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+/* Answer Button */
+
+.quiz-page .answer-option {
+    position: relative;
+
+    min-width: 0;
+    min-height: 48px;
+
+    display: flex;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+/* Hide Default Radio */
+
+.quiz-page .answer-option input {
+    position: absolute;
+
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+/* Answer Appearance */
+
+.quiz-page .answer-option span {
+    width: 100%;
+    min-height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px;
+
+    color: #d8c7aa;
+
+    background: rgba(5, 5, 5, 0.45);
+
+    border: 1px solid #59462d;
+
+    font-size: 14px;
+    text-align: center;
+
+    transition: 0.3s ease;
+}
+
+/* Hover */
+
+.quiz-page .answer-option:hover span {
+    color: #f0cf91;
+
+    border-color: #d9a653;
+
+    background: rgba(217, 166, 83, 0.10);
+}
+
+/* Selected Answer */
+
+.quiz-page .answer-option:has(input:checked) span {
+    color: #17130f;
+
+    background: #d9a653;
+
+    border-color: #f0cf91;
+
+    box-shadow: 0 0 15px rgba(217, 166, 83, 0.2);
+}
+
+/* Keyboard Focus */
+
+.quiz-page .answer-option input:focus-visible + span {
+    outline: 2px solid #f0cf91;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   SUBMIT AREA
+========================================= */
+
+.quiz-page .quiz-submit-area {
+    text-align: center;
+
+    margin-top: 45px;
+    padding: 35px 15px 10px;
+
+    border-top: 1px solid rgba(217, 166, 83, 0.3);
+}
+
+.quiz-page .quiz-submit-area p {
+    color: #b7a78e;
+
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Submit Button */
+
+.quiz-page .quiz-submit-area button {
+    min-width: 230px;
+
+    padding: 16px 35px;
+
+    color: #1b150e;
+
+    background: linear-gradient(
+        135deg,
+        #e9c17d,
+        #b58a50
+    );
+
+    border: 1px solid #f0cf91;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.quiz-page .quiz-submit-area button:hover {
+    background: #f0cf91;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 7px 25px rgba(217, 166, 83, 0.25);
+}
+
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.quiz-page .quiz-footer {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 60px;
+
+    padding: 45px 20px;
+}
+
+.quiz-page .quiz-footer a {
+    color: #e9c17d;
+
+    background: rgba(20, 15, 10, 0.85);
+
+    border: 1px solid #b58a50;
+    border-radius: 25px;
+
+    padding: 13px 30px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.quiz-page .quiz-footer a:hover {
+    color: #17130f;
+    background: #d9a653;
+
+    transform: translateY(-4px);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .quiz-page .quiz-main {
+        width: 94%;
+    }
+
+    .quiz-page .quiz-hero {
+        margin: 35px auto 40px;
+        padding: 55px 20px 35px;
+    }
+
+    .quiz-page .quiz-hero h1 {
+        font-size: 36px;
+    }
+
+    .quiz-page .quiz-eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .quiz-page .quiz-hero p {
+        font-size: 14px;
+    }
+
+    .quiz-page .quiz-stats strong {
+        font-size: 20px;
+    }
+
+    .quiz-page .quiz-stats span {
+        font-size: 10px;
+    }
+
+    .quiz-page .quiz-panel {
+        padding: 22px 15px;
+    }
+
+    .quiz-page .quiz-panel-heading h2 {
+        font-size: 25px;
+    }
+
+    .quiz-page .quiz-icon {
+        font-size: 38px;
+    }
+
+    .quiz-page .quiz-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .quiz-page .quiz-question {
+        padding: 20px;
+    }
+
+    .quiz-page .quiz-question legend {
+        font-size: 16px;
+    }
+
+    .quiz-page .answer-option span {
+        font-size: 13px;
+    }
+
+    .quiz-page .quiz-footer {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .quiz-page .answer-options {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-page .quiz-hero h1 {
+        font-size: 30px;
+    }
+
+    .quiz-page .quiz-stats {
+        gap: 5px;
+    }
+}
+
+
+
+
+/* =================================
+   CONTACT PAGE - VISITOR GUIDE
+================================= */
+
+.contact-page {
+    color: #eee2ce;
+}
+
+/* HERO SECTION */
+
+.contact-page .contact-hero {
+    width: 88%;
+    max-width: 1250px;
+    min-height: 310px;
+    margin: 55px auto 45px;
+    padding: 65px 30px;
+    box-sizing: border-box;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(12, 10, 8, 0.94),
+            rgba(65, 43, 20, 0.82),
+            rgba(12, 10, 8, 0.94)
+        );
+
+    border: 1px solid #9c743d;
+    border-top: 4px solid #d9a653;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+
+    position: relative;
+}
+
+.contact-page .contact-hero::before,
+.contact-page .contact-hero::after {
+    content: "";
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    border-color: #d9a653;
+    border-style: solid;
+}
+
+.contact-page .contact-hero::before {
+    top: 12px;
+    left: 12px;
+    border-width: 2px 0 0 2px;
+}
+
+.contact-page .contact-hero::after {
+    bottom: 12px;
+    right: 12px;
+    border-width: 0 2px 2px 0;
+}
+
+.contact-page .contact-hero h1 {
+    color: #f0cf91;
+    font-size: 45px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.contact-page .contact-hero h2 {
+    color: #d9a653;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.contact-page .contact-hero p {
+    color: #d8c6a9;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+}
+
+/* MAIN CONTENT */
+
+.contact-page .contact-main {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* GENERAL SECTION STYLE */
+
+.contact-page .contact-section {
+    margin: 40px 0;
+    padding: 30px;
+    background: rgba(18, 14, 10, 0.90);
+    border: 1px solid #806039;
+    border-top: 3px solid #d9a653;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.contact-page .contact-section > h2 {
+    color: #e5b968;
+    font-size: 30px;
+    text-align: center;
+    margin: 0 0 28px;
+    letter-spacing: 1px;
+}
+
+.contact-page .contact-section > h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 2px;
+    background: #b58a50;
+    margin: 13px auto 0;
+}
+
+/* OPENING HOURS */
+
+.contact-page .hours-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-page .hours-card {
+    padding: 25px;
+    background: linear-gradient(
+        145deg,
+        rgba(76, 51, 27, 0.55),
+        rgba(24, 19, 14, 0.95)
+    );
+    border: 1px solid #8e6b3d;
+    border-left: 4px solid #d9a653;
+    transition: 0.3s ease;
+}
+
+.contact-page .hours-card:hover {
+    transform: translateY(-5px);
+    border-color: #d9a653;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.contact-page .hours-card h3 {
+    color: #e8c789;
+    font-size: 19px;
+    margin: 0 0 20px;
+    line-height: 1.5;
+}
+
+.contact-page .hours-card ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.contact-page .hours-card li {
+    color: #dfd0b8;
+    margin: 14px 0;
+    line-height: 1.6;
+}
+
+/* LOCATION */
+
+.contact-page .location-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.contact-page .location-content img {
+    width: 48%;
+    height: 300px;
+    object-fit: cover;
+    border: 2px solid #a77d43;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+}
+
+.contact-page .location-info {
+    flex: 1;
+    padding: 20px;
+}
+
+.contact-page .location-info p {
+    color: #e3d2b7;
+    font-size: 19px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.contact-page .location-info a {
+    display: inline-block;
+    padding: 13px 27px;
+    color: #17120c;
+    background: linear-gradient(
+        135deg,
+        #eac77e,
+        #b58a50
+    );
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+    
+}
+
+.contact-page .location-info a:hover {
+    background: #f0cf91;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(217, 166, 83, 0.3);
+    
+}
+
+/* CONTACT DETAILS */
+
+.contact-page .contact-details {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.contact-page .contact-details p {
+    flex: 1;
+    min-width: 230px;
+    padding: 22px;
+    text-align: center;
+    color: #e7d2af;
+    background: rgba(83, 59, 32, 0.35);
+    border: 1px solid #806039;
+    font-size: 17px;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+
+.contact-page .contact-details p:hover {
+    border-color: #d9a653;
+    background: rgba(113, 78, 39, 0.35);
+}
+
+/* USEFUL LINKS */
+
+.contact-page .useful-section ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.contact-page .useful-section li a {
+    display: block;
+    min-width: 170px;
+    padding: 16px 22px;
+    text-align: center;
+    color: #e8c789;
+    text-decoration: none;
+    border: 1px solid #8e6b3d;
+    background: rgba(66, 45, 24, 0.45);
+    transition: 0.3s;
+}
+
+.contact-page .useful-section li a:hover {
+    color: #17120c;
+    background: #d9a653;
+    border-color: #f0cf91;
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+
+.contact-page .contact-footer {
+    margin-top: 60px;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(9, 10, 12, 0.95);
+    border-top: 2px solid #976a2c;
+}
+
+.contact-page .contact-footer p {
+    color: #cbb895;
+    margin: 0;
+}
+
+.contact-page .contact-footer a {
+    color: #e9d5b4;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-page .contact-footer a:hover {
+    color: #171105;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .contact-page .contact-hero {
+        width: 92%;
+        padding: 50px 20px;
+    }
+
+    .contact-page .contact-hero h1 {
+        font-size: 32px;
+    }
+
+    .contact-page .hours-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-page .location-content {
+        flex-direction: column;
+    }
+
+    .contact-page .location-content img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .contact-page .contact-section {
+        padding: 22px;
+    }
+
+    .contact-page .contact-footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .contact-page .contact-hero h1 {
+        font-size: 27px;
+    }
+
+    .contact-page .contact-section > h2 {
+        font-size: 25px;
+    }
+
+    .contact-page .hours-card h3 {
+        font-size: 17px;
+    }
+
+    .contact-page .location-info p {
+        font-size: 16px;
+    }
+
+    .contact-page .useful-section ul {
+        flex-direction: column;
+    }
+
+    .contact-page .useful-section li a {
+        width: auto;
+    }
+}
+
+
+
+
+/* CONTACT PAGE - ALIGNMENT FIX */
+
+.contact-page .contact-hero {
+    width: 88%;
+    max-width: 1250px;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-page .contact-main {
+    width: 88%;
+    max-width: 1250px;
+    box-sizing: border-box;
+    margin-left: 185px;
+    margin-right: auto;
+    
+}
+
+.contact-page .contact-section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+
+/* REVERSE FOOTER CONTENT */
+
+.contact-page .contact-footer {
+    flex-direction: row-reverse;
+}
+
+@media (max-width: 768px) {
+    .contact-page .contact-footer {
+        flex-direction: column;
+    }
+}
+
+
+
+/* MUMMIES PAGE - MOVE TEXT UP */
+
+.mummies-page section > h2,
+.mummies-page section > p {
+    position: relative;
+    top: -35px;
+}
+
+
+
+/* CENTER GET DIRECTIONS BUTTON */
+
+.contact-page .location-info a {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   GRAND EGYPTIAN MUSEUM
+   QUIZ RESULT - FINAL LUXURY DESIGN
+========================================== */
+
+
+/* 1. FULL PAGE BACKGROUND */
+
+body.result-page {
+
+    margin: 0;
+    padding: 0;
+
+    width: 100%;
+    min-height: 100vh;
+
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow-x: hidden;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 3, 1, 0.08),
+            rgba(5, 3, 1, 0.08)
+        ),
+        url("images 2/result.jpeg");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Georgia, serif;
+}
+
+
+/* 2. MAIN CONTENT CONTAINER */
+
+.result-page .result-container {
+
+    width: 100%;
+    max-width: 750px;
+
+    min-height: 100vh;
+
+    margin: 0 auto;
+    padding: 25px 15px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 0;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    text-align: center;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+/* 3. SCORE CIRCLE */
+
+.result-page .score-circle {
+
+    width: 295px;
+    height: 295px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    border: 5px solid #f5d18a;
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            #211507 0%,
+            #0e0904 75%,
+            #050302 100%
+        );
+
+    box-shadow:
+
+        0 0 12px #f5ce80,
+
+        0 0 28px rgba(255, 192, 75, 0.65),
+
+        0 0 55px rgba(255, 192, 75, 0.3);
+
+    position: relative;
+    z-index: 2;
+
+}
+
+
+/* 4. SCORE NUMBER */
+
+.result-page .score-number {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #ffe7b0;
+
+    font-family: Georgia, serif;
+
+    font-size: 76px;
+    font-weight: normal;
+
+    line-height: 1;
+
+    white-space: nowrap;
+
+    text-shadow:
+        0 0 12px rgba(255, 220, 150, 0.2);
+
+}
+
+
+/* 5. SCORE DIVIDER */
+
+.result-page .score-line {
+
+    width: 65%;
+    height: 2px;
+
+    background: #eac477;
+
+    margin: 17px 0 12px;
+
+    position: relative;
+
+}
+
+
+/* DIAMOND IN THE MIDDLE */
+
+.result-page .score-line::after {
+
+    content: "";
+
+    width: 11px;
+    height: 11px;
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(45deg);
+
+    background: #ffe5a4;
+
+    box-shadow: 0 0 8px #f5d18a;
+
+}
+
+
+/* 6. SCORE PERCENTAGE */
+
+.result-page .score-percent {
+
+    color: #f6d995;
+
+    font-family: Georgia, serif;
+
+    font-size: 35px;
+
+    line-height: 1.2;
+
+}
+
+
+/* 7. RESULT MESSAGE BOX */
+
+.result-page .result-message {
+
+    width: 100%;
+    max-width: 620px;
+
+    min-height: 133px;
+
+    margin: 0;
+
+    padding: 14px 35px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 2;
+
+    background:
+        rgba(15, 9, 4, 0.82);
+
+    border: 1.5px solid #dcb66f;
+
+    border-radius: 20px;
+
+    box-shadow:
+
+        0 0 12px rgba(255, 194, 87, 0.18),
+
+        inset 0 0 15px rgba(255, 194, 87, 0.06);
+
+}
+
+
+/* 8. MESSAGE HEADING */
+
+.result-page .result-message h2 {
+
+    margin: 0 0 5px;
+
+    color: #f8dca0;
+
+    font-family: Georgia, serif;
+
+    font-size: 47px;
+
+    font-weight: normal;
+
+    line-height: 1.15;
+
+}
+
+
+/* LEFT STAR */
+
+.result-page .result-message h2::before {
+
+    content: "✦";
+
+    position: absolute;
+
+    left: 8%;
+
+    color: #ffe0a0;
+
+    font-size: 22px;
+
+}
+
+
+/* RIGHT STAR */
+
+.result-page .result-message h2::after {
+
+    content: "✦";
+
+    position: absolute;
+
+    right: 8%;
+
+    color: #ffe0a0;
+
+    font-size: 22px;
+
+}
+
+
+/* 9. MESSAGE DESCRIPTION */
+
+.result-page .result-message p {
+
+    margin: 0;
+
+    color: #eee0bd;
+
+    font-family: Georgia, serif;
+
+    font-size: 22px;
+
+    font-style: italic;
+
+    line-height: 1.4;
+
+}
+
+
+/* 10. BUTTONS CONTAINER */
+
+.result-page .result-buttons {
+
+    width: 100%;
+    max-width: 610px;
+
+    margin-top: 40px;
+
+    display: flex;
+
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 40px;
+
+    position: relative;
+    z-index: 2;
+
+}
+
+
+/* 11. BUTTON DESIGN */
+
+.result-page .result-buttons button,
+.result-page .result-buttons a {
+
+    width: 267px;
+    height: 65px;
+
+    flex-shrink: 0;
+
+    padding: 10px 15px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    color: #f5d995;
+
+    background:
+        rgba(15, 9, 4, 0.9);
+
+    border: 2px solid #dfb873;
+
+    border-radius: 45px;
+
+    font-family: Georgia, serif;
+
+    font-size: 19px;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+}
+
+
+/* 12. BUTTON HOVER */
+
+.result-page .result-buttons button:hover,
+.result-page .result-buttons a:hover {
+
+    background: #d9ae65;
+
+    color: #160e06;
+
+    box-shadow:
+
+        0 0 15px #e9bd68,
+
+        0 0 30px rgba(255, 190, 75, 0.4);
+
+    transform: translateY(-3px);
+
+}
+
+
+/* 13. REMOVE OLD RESULT HEADER */
+
+.result-page .result-top {
+
+    display: none !important;
+
+}
+
+
+/* 14. MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    body.result-page {
+
+        background-attachment: scroll;
+
+        background-position: center center;
+
+    }
+
+    .result-page .result-container {
+
+        min-height: 100vh;
+
+        padding: 25px 12px;
+
+    }
+
+    .result-page .score-circle {
+
+        width: 235px;
+        height: 235px;
+
+    }
+
+    .result-page .score-number {
+
+        font-size: 55px;
+
+    }
+
+    .result-page .score-percent {
+
+        font-size: 28px;
+
+    }
+
+    .result-page .result-message {
+
+        min-height: 115px;
+
+        padding: 14px 25px;
+
+    }
+
+    .result-page .result-message h2 {
+
+        font-size: 31px;
+
+    }
+
+    .result-page .result-message p {
+
+        font-size: 16px;
+
+    }
+
+    .result-page .result-buttons {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        margin-top: 25px;
+
+    }
+
+    .result-page .result-buttons button,
+    .result-page .result-buttons a {
+
+        width: 100%;
+
+        max-width: 300px;
+
+        height: 58px;
+
+        font-size: 17px;
+
+    }
+
+}
+
+/* CONTACT PAGE - MOBILE LAYOUT FIX */
+@media (max-width: 768px) {
+    .contact-page {
+        width: 100%;
+        overflow-x: hidden;
+        background-size: cover;
+        background-position: center top;
+        background-repeat: no-repeat;
+        background-attachment: scroll;
+    }
+
+    .contact-page nav {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 12px 14px;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .contact-page nav h2 {
+        width: 100%;
+        margin: 0 0 6px;
+        text-align: center;
+        font-size: 21px;
+    }
+
+    .contact-page nav a {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .contact-page .contact-hero {
+        width: calc(100% - 28px);
+        max-width: 560px;
+        margin: 28px auto;
+        padding: 38px 16px;
+        min-height: auto;
+        box-sizing: border-box;
+    }
+
+    .contact-page .contact-hero h1 {
+        font-size: clamp(23px, 6vw, 32px);
+    }
+
+    .contact-page .contact-hero h2 {
+        font-size: 22px;
+    }
+
+    .contact-page .contact-hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .contact-page .contact-main {
+        width: calc(100% - 28px);
+        max-width: 560px;
+        margin: 0 auto !important;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .contact-page .contact-section {
+        width: 100%;
+        margin: 22px auto;
+        padding: 20px 15px;
+        box-sizing: border-box;
+    }
+
+    .contact-page .contact-section > h2 {
+        font-size: 24px;
+    }
+
+    .contact-page .hours-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .contact-page .hours-card {
+        width: 100%;
+        padding: 18px 14px;
+        box-sizing: border-box;
+    }
+
+    .contact-page .hours-card h3 {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .contact-page .hours-card li {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .contact-page .location-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .contact-page .location-content img {
+        width: 100%;
+        max-width: 100%;
+        height: 210px;
+        object-fit: cover;
+        box-sizing: border-box;
+    }
+
+    .contact-page .location-info {
+        width: 100%;
+        padding: 8px 4px;
+        box-sizing: border-box;
+    }
+
+    .contact-page .location-info p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .contact-page .contact-details {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .contact-page .contact-details p {
+        overflow-wrap: anywhere;
+        font-size: 14px;
+    }
+
+    .contact-page .useful-section ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .contact-page .useful-section li,
+    .contact-page .useful-section li a {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .contact-page .contact-footer {
+        width: 100%;
+        max-width: 100%;
+        margin: 28px 0 0;
+        padding: 18px 14px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        text-align: center;
+    }
+}
